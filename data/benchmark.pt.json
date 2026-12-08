@@ -84,7 +84,7 @@
    "As fichas não confirmadas (“a verificar”) não são publicadas. Os preços não encontrados são indicados como “não informado”. Nenhuma avaliação de qualidade ou classificação é feita: as ferramentas são descritas, não pontuadas.",
    "Atualização: diária, por monitoramento automatizado; versões e datas são verificadas novamente na fonte.",
    "Precisão de detecção: este benchmark não pontua nem mede os motores de detecção. Para comparar a precisão de detecção, a referência citada é o benchmark reproduzível da Accessibility.build (novembro de 2026, página publicada em 3 set. 2026 e modificada em 16 nov. 2026): em uma página com 30 defeitos WCAG introduzidos de propósito, o IBM Equal Access encontrou 19, o axe-core 16, o Lighthouse 15 e o HTML_CodeSniffer 12; 5 defeitos não foram encontrados por nenhum dos quatro. A página de teste e os resultados brutos são publicados para que o teste possa ser refeito. Fonte: https://accessibility.build/research/accessibility-testing-tools-benchmark",
-   "Transparência: o autor deste benchmark está criando o InspectA11y, uma ferramenta de apoio à realização de auditorias de acessibilidade, em desenvolvimento. O InspectA11y não é avaliado neste benchmark, que descreve ferramentas sem pontuá-las nem classificá-las."
+   "Transparência: o autor, Ubirajara Lucena, está desenvolvendo o InspectA11y, uma ferramenta de auditoria de acessibilidade. Ela não está incluída neste benchmark."
   ],
   "includdy": {
    "source": "https://www.data.gouv.fr/datasets/outils-daccessibilite-numerique-utilises-en-france-offres-gratuites-et-payantes",

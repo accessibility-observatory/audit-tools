@@ -73,7 +73,7 @@ In the matrix, a cell is **covers** (the step is central to the category), **par
 
 - Official vendor pages, GitHub and npm repositories, extension store pages.
 - WebAIM surveys: practitioner survey #3 (2021) and screen reader survey #11.
-- The Includdy dataset on data.gouv.fr (22 November 2026, French Open Licence 2.0): https://www.data.gouv.fr/datasets/outils-daccessibilite-numerique-utilises-en-france-offres-gratuites-et-payantes
+- The Includdy dataset (dataset removed from data.gouv.fr, accessed 22 Nov 2026; data of 22 November 2026, French Open Licence 2.0).
 
 Rules:
 
@@ -118,9 +118,9 @@ Other comparisons of accessibility tools are published online, often by vendors.
 | [Accessibility.build — Accessibility Testing Tools Benchmark 2026](https://accessibility.build/research/accessibility-testing-tools-benchmark) | Reproducible benchmark of four engines (axe-core, Lighthouse, HTML_CodeSniffer, IBM Equal Access) on a page with 30 known defects, updated November 2026: 19, 16, 15 and 12 defects found, 5 found by none. |
 | [BarrierBreak — A Comparative Study of BarrierBreak A11yInspect and Other Accessibility Testing Tools](https://www.barrierbreak.com/comparitive-study-a11yinspect-other-accessibility-testing-tools/) | Study by the vendor BarrierBreak (published 20 February 2026, updated 7 December 2026) comparing A11yInspect with seven tools on three pages, with anonymised competitors (Tool 1 to Tool 7). |
 
-## 10. Conflict of interest
+## 10. Disclosure
 
-The maintainer, Ubirajara Lucena, also builds InspectA11y, a commercial tool for accessibility audits, which is under development. InspectA11y is not evaluated in this benchmark. The benchmark describes tools without scoring or ranking them.
+Disclosure: the author, Ubirajara Lucena, is developing InspectA11y, an accessibility audit tool. It is not included in this benchmark.
 
 ## 11. Accessibility of the live pages
 

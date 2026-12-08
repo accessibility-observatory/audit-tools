@@ -50,9 +50,9 @@ If you want to compare detection accuracy, see the reproducible benchmark by Acc
 
 In that test, one page had 30 WCAG defects added on purpose. IBM Equal Access found 19, axe-core found 16, Lighthouse found 15 and HTML_CodeSniffer found 12. Five defects were found by none of the four tools. The test page and the raw results are published, so anyone can repeat the test.
 
-## Conflict of interest
+## Disclosure
 
-The maintainer of this repository, **Ubirajara Lucena**, also builds **InspectA11y**, a commercial tool for accessibility audits, which is **under development**. InspectA11y is **not evaluated** in this benchmark. The benchmark describes tools; it does not score them or rank them. The same statement is on the three live pages, in the method section ("Méthode et sources", "Method and sources", "Método e fontes").
+Disclosure: the author, Ubirajara Lucena, is developing InspectA11y, an accessibility audit tool. It is not included in this benchmark. The same statement is on the three live pages, in the method section ("Méthode et sources", "Method and sources", "Método e fontes").
 
 ## Suggest a correction
 
@@ -62,7 +62,7 @@ If something is wrong, for example a mistake or a missing tool, please [open an 
 
 The data and text in this repository are licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**: https://creativecommons.org/licenses/by/4.0/. See [LICENSE](LICENSE).
 
-Part of the data comes from the Includdy dataset on data.gouv.fr, reused under the French Open Licence 2.0 (Licence Ouverte 2.0). Includdy is named as the source on the live pages.
+Part of the data comes from the Includdy dataset (dataset removed from data.gouv.fr, accessed 22 Nov 2026), reused under the French Open Licence 2.0 (Licence Ouverte 2.0). Includdy is named as the source on the live pages.
 
 ## How to cite
 
