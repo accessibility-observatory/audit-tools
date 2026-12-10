@@ -2,9 +2,9 @@
  "meta": {
   "title": "Benchmark of accessibility audit tools",
   "language": "en",
-  "updated": "2026-12-08",
-  "tools_published": 147,
-  "tools_in_base": 179,
+  "updated": "2026-12-09",
+  "tools_published": 152,
+  "tools_in_base": 187,
   "categories": [
    "Engines, checkers and automated platforms",
    "Manual and guided inspection",
@@ -18,15 +18,15 @@
    "Standards and guidelines"
   ],
   "category_counts": {
-   "Engines, checkers and automated platforms": 49,
+   "Engines, checkers and automated platforms": 51,
    "Manual and guided inspection": 13,
    "Bookmarklets": 5,
-   "DevTools and audit browsers": 4,
+   "DevTools and audit browsers": 5,
    "Contrast, colour and visual safety": 12,
    "Assistive technologies": 11,
    "PDF, documents and media": 11,
    "Audit management and compliance reports": 14,
-   "Emerging: IDE, MCP, AI and extensions": 19,
+   "Emerging: IDE, MCP, AI and extensions": 21,
    "Standards and guidelines": 9
   },
   "audit_steps": [
@@ -1005,15 +1005,16 @@
    ],
    "automation": "mixte",
    "pricing_detail": "Pricing not published",
-   "version": "—",
-   "version_date": "—",
-   "strengths_limits": "Testing and governance platform + expert audits; VPAT/ACR framework. Level Access announced the shutdown of Tenon.io on 7 August 2023.",
+   "version": "2026.12",
+   "version_date": "2026-12-09",
+   "strengths_limits": "Testing and governance platform + expert audits; VPAT/ACR reference. Level Access announced the shutdown of Tenon.io on 7 August 2023. The platform's 2026.12 release notes cite conformance-score trend charts and OAuth 2.1 authentication for its MCP server.",
    "audience": "Large organisations",
    "source_url": "https://www.levelaccess.com/",
    "other_sources": [
-    "https://www.levelaccess.com/"
+    "https://www.levelaccess.com/",
+    "https://client.levelaccess.com/hc/en-us/articles/37459546339223-Platform-updates-2026"
    ],
-   "last_verified": "2026-12-05",
+   "last_verified": "2026-12-09",
    "audit_steps": [
     "auto",
     "man",
@@ -1021,7 +1022,7 @@
     "suiv",
     "collab"
    ],
-   "analysis": "Testing and governance platform combined with expert audits, with a VPAT/ACR framework. It illustrates the hybrid tool + service model. Level Access states that it announced the shutdown of Tenon.io on 7 August 2023.",
+   "analysis": "Testing and governance platform coupled with expert audits, with a VPAT/ACR reference. It illustrates the hybrid tool + service model. Level Access says it announced the shutdown of Tenon.io on 7 August 2023. The 2026.12 release notes (help-center page updated on 9 December 2026) add conformance-score trend charts and OAuth 2.1 authentication for the MCP server.",
    "pricing_model": "On quote"
   },
   {
@@ -1732,15 +1733,15 @@
    ],
    "automation": "automatisé",
    "pricing_detail": "GPL-2.0-or-later licence (npm)",
-   "version": "5.2.0",
-   "version_date": "2026-11-24",
+   "version": "5.2.1",
+   "version_date": "2026-12-07",
    "strengths_limits": "Designed for content editors: flags errors where they occur with a tooltip.",
    "audience": "Content editors, contributors",
    "source_url": "https://sa11y.netlify.app/",
    "other_sources": [
     "https://github.com/ryersondmp/sa11y"
    ],
-   "last_verified": "2026-12-05",
+   "last_verified": "2026-12-09",
    "audit_steps": [
     "auto",
     "collab"
@@ -2817,21 +2818,23 @@
    ],
    "automation": "manuel",
    "pricing_detail": "W3C tool",
-   "version": "2.0.3",
-   "version_date": "2021-09-23",
-   "strengths_limits": "WCAG-EM report assistant; GitHub repository archived, last release in 2021.",
+   "version": "4.1.3",
+   "version_date": "2026-12-08",
+   "strengths_limits": "WCAG-EM report assistant developed by W3C/WAI; still maintained (version 4.1.3 of 8 December 2026). The old w3c/wcag-em-report-tool repository is archived; the current repository is w3c/wai-wcag-em-report-tool.",
    "audience": "Auditors",
    "source_url": "https://www.w3.org/WAI/eval/report-tool/",
    "other_sources": [
+    "https://github.com/w3c/wai-wcag-em-report-tool",
+    "https://github.com/w3c/wai-wcag-em-report-tool/releases/tag/4.1.3",
     "https://github.com/w3c/wcag-em-report-tool",
     "https://www.data.gouv.fr/datasets/outils-daccessibilite-numerique-utilises-en-france-offres-gratuites-et-payantes"
    ],
-   "last_verified": "2026-12-05",
+   "last_verified": "2026-12-09",
    "audit_steps": [
     "cad",
     "rap"
    ],
-   "analysis": "Online assistant to build a WCAG-EM report. According to Includdy, it does not test pages: findings come from a human evaluation. The GitHub repository is archived, with a last release in 2021.",
+   "analysis": "Online assistant for building a WCAG-EM report. According to Includdy, it does not test pages: findings come from a human evaluation. W3C lists it as updated on 8 December 2026 (version 4.1.3, whose GitHub release only changes the Dutch translation). The old w3c/wcag-em-report-tool repository is archived.",
    "pricing_model": "Free",
    "includdy": {
     "source": "https://www.data.gouv.fr/datasets/outils-daccessibilite-numerique-utilises-en-france-offres-gratuites-et-payantes",
@@ -5093,15 +5096,15 @@
    ],
    "automation": "automatisé",
    "pricing_detail": "MIT licence (npm)",
-   "version": "11.0.2",
-   "version_date": "2026-12-03",
+   "version": "11.0.3",
+   "version_date": "2026-12-07",
    "strengths_limits": "Addon built on axe-core; adds an Accessibility panel to Storybook and a toolbar button to simulate different visual impairments; the Storybook documentation repeats Deque's figure: up to 57% of WCAG issues detected automatically.",
    "audience": "Developers and design system teams",
    "source_url": "https://storybook.js.org/docs/writing-tests/accessibility-testing",
    "other_sources": [
     "https://www.npmjs.com/package/@storybook/addon-a11y"
    ],
-   "last_verified": "2026-12-06",
+   "last_verified": "2026-12-09",
    "audit_steps": [
     "auto",
     "ctr",
@@ -5388,24 +5391,25 @@
    ],
    "automation": "automatisé",
    "pricing_detail": "MIT licence",
-   "version": "5.53.0",
-   "version_date": "2026-12-08",
-   "strengths_limits": "Static and rendered audits, contrast on images, “blind” usability tests, PDF/DOCX screening, caption quality, prefers-reduced-motion audit and “evidence packs” to be signed by a human, with no dependencies (repository description). According to the v5.48.0 notes, A/AA criteria coverage rises to 49 of 55; according to the v5.52.0 and v5.53.0 notes, the tool automatically confirms 45 of 45 failures and produces no false positives on 96 ACT cases, the author pointing out that axe-core carries many more rules for a continuous integration check.",
+   "version": "5.56.0",
+   "version_date": "2026-12-09",
+   "strengths_limits": "Static and rendered audits, contrast on images, \"blind\" usability tests, PDF/DOCX screening, caption quality, prefers-reduced-motion audit and \"evidence packs\" to be signed off by a human, with no dependencies (repository description). According to the v5.48.0 notes, coverage of A/AA criteria rises to 49 of 55; according to those of v5.52.0 and v5.53.0, the tool automatically confirms 45 failures out of 45 and produces no false positives on 96 ACT cases, the author noting that axe-core carries many more rules for continuous-integration checks. According to the v5.56.0 notes, across 694 ACT fixtures the automatic run completes 34 of the 37 approved rules and the assisted run 37 of 37 (author's figures).",
    "audience": "Developers using AI coding agents; auditors who want automated evidence",
    "source_url": "https://github.com/kinti/a11y-toolkit",
    "other_sources": [
     "https://github.com/kinti/a11y-toolkit/releases/tag/v5.48.0",
     "https://github.com/kinti/a11y-toolkit/releases/tag/v5.52.0",
-    "https://github.com/kinti/a11y-toolkit/releases/tag/v5.53.0"
+    "https://github.com/kinti/a11y-toolkit/releases/tag/v5.53.0",
+    "https://github.com/kinti/a11y-toolkit/releases/tag/v5.56.0"
    ],
-   "last_verified": "2026-12-08",
+   "last_verified": "2026-12-09",
    "audit_steps": [
     "auto",
     "ctr",
     "doc",
     "rap"
    ],
-   "analysis": "Open source toolkit for AI coding agents, which combines static, rendered and journey audits. The release notes detail the targeted WCAG criteria and the precision measurements with each addition, with a very fast release pace (five versions between 7 and 8 December 2026). The coverage and precision figures are declared by the author, who himself acknowledges that axe-core covers many more rules.",
+   "analysis": "Open-source toolkit for AI coding agents, combining static audits, rendered audits and user journeys. The release notes detail the WCAG criteria targeted and the accuracy measurements for each addition, with a very fast release pace (nine versions, from 5.48 to 5.56, between 7 and 9 December 2026). The coverage and accuracy figures are declared by the author, who himself acknowledges that axe-core covers many more rules.",
    "pricing_model": "Free (open source)"
   },
   {
@@ -5674,8 +5678,8 @@
    ],
    "automation": "automatisé",
    "pricing_detail": "MIT licence (npm package)",
-   "version": "0.12.0",
-   "version_date": "2026-12-08",
+   "version": "0.13.0",
+   "version_date": "2026-12-09",
    "strengths_limits": "CSS framework whose build fails on values outside the design system, insufficient contrast (light and dark), fields without labels, images without alt, links and buttons without names and targets smaller than 44 px, with the suggested fix (README). Also checks ARIA and keyboard errors, and warns about skipped headings, vague links and videos without captions; JSON output for continuous integration and AI agents.",
    "audience": "Front-end developers and design system teams, including with AI coding agents",
    "source_url": "https://kerfcss.dev/",
@@ -5684,13 +5688,13 @@
     "https://github.com/SourceCodeSpain/kerf",
     "https://news.ycombinator.com/item?id=50795839"
    ],
-   "last_verified": "2026-12-08",
+   "last_verified": "2026-12-09",
    "audit_steps": [
     "auto",
     "ctr",
     "suiv"
    ],
-   "analysis": "CSS framework that builds accessibility checks into the build: a contrast error, a missing label or a target that is too small stops compilation with a suggested fix. The checks also appear while typing in VS Code and JetBrains IDEs, which moves detection to the moment the code is written. Very recent project (0.x versions published since 4 December 2026); it only covers what can be checked in the source code, not manual checks.",
+   "analysis": "CSS framework that builds accessibility checks into the build: a contrast error, a missing label or a target that is too small stops compilation, with a suggested fix. The checks also appear while typing in VS Code and JetBrains IDEs, which moves detection to the moment the code is written. Very recent project (0.x versions published since 4 December 2026, 0.13.0 on 9 December); it only covers what can be verified in the source code, not manual checks.",
    "pricing_model": "Free (open source)"
   },
   {
@@ -5753,6 +5757,180 @@
    ],
    "analysis": "Free offline audit tool designed for freelancers, whose accessibility part is limited to seven WCAG 2.1 checks out of 36 multi-domain checks. White-label reports (HTML, PDF) are part of the paid Pro version. It suits a first triage shown to a client, not an accessibility audit.",
    "pricing_model": "Freemium"
+  },
+  {
+   "id": "accessforge",
+   "name": "AccessForge — WCAG 2.2 AA & ADA Title II Auditor",
+   "category": "Engines, checkers and automated platforms",
+   "vendor": "Yan Squared",
+   "type": "émergent",
+   "platforms": [
+    "Web application (analysis of a URL or pasted HTML)",
+    "Chrome extension"
+   ],
+   "standards": [
+    "WCAG 2.1 / 2.2 A and AA (subset)",
+    "VPAT 2.5 (draft)"
+   ],
+   "automation": "automatisé",
+   "pricing_detail": "Free tier; 7-day pass at $49; Agency Pro at $79 per month or $499 per year (pricing page)",
+   "version": "1.0.0",
+   "version_date": "2026-12-07",
+   "strengths_limits": "Analyzes the HTML returned by the server for a public URL with 16 deterministic rules (WCAG 2.1 / 2.2 A and AA) run in the browser, plus the presence of an accessibility statement and detection of overlay scripts; the extension audits the live DOM. Produces a draft VPAT 2.5 whose rows all start at \"Not evaluated\", white-label PDFs and a batch of 25 URLs (vendor's site). According to its methodology page, the URL analysis does not run JavaScript and tests neither reflow, text spacing nor non-text contrast; the result does not certify conformance.",
+   "audience": "Developers and agencies (\"Agency Pro\" plan)",
+   "source_url": "https://accessforge.yansquared.com/",
+   "other_sources": [
+    "https://accessforge.yansquared.com/pricing/",
+    "https://accessforge.yansquared.com/methodology/",
+    "https://chromewebstore.google.com/detail/accessforge-%E2%80%94-wcag-22-aa/mjidnbckighjliaaemejehhikhkdimko",
+    "https://extensiontracker.com/extension/mjidnbckighjliaaemejehhikhkdimko"
+   ],
+   "last_verified": "2026-12-09",
+   "audit_steps": [
+    "auto",
+    "rap"
+   ],
+   "analysis": "Partly free tool that analyzes a URL's HTML with sixteen deterministic rules and produces a draft VPAT 2.5 in which no row is pre-ticked. Its methodology page itself describes its limits: no JavaScript execution for URL analysis, several criteria not tested, and a result that does not amount to certification. It also detects a few overlay scripts and recommends fixes in the source code.",
+   "pricing_model": "Freemium"
+  },
+  {
+   "id": "guardiao-nbr-17225",
+   "name": "Guardião NBR 17225",
+   "category": "DevTools and audit browsers",
+   "vendor": "oliveiraD4vi (GitHub repository)",
+   "type": "side-project",
+   "platforms": [
+    "Chromium extension (Manifest V3) with a DevTools panel"
+   ],
+   "standards": [
+    "ABNT NBR 17225:2025"
+   ],
+   "automation": "mixte",
+   "pricing_detail": "MIT licence",
+   "version": "2.0.5",
+   "version_date": "2026-12-02",
+   "strengths_limits": "Audits a page against the Brazilian standard ABNT NBR 17225:2025: a catalogue of 146 items (96 requirements and 50 recommendations); according to the repository, 45 can be fully automated, 78 semi-automated and 23 cannot be automated. Checks that require judgement are presented as candidates for human review, never as confirmed failures; result triage, local history, JSON and CSV export, visual-impairment simulation. The repository states that the result does not certify conformance.",
+   "audience": "Web teams and auditors working with the Brazilian standard",
+   "source_url": "https://github.com/oliveiraD4vi/nbr-17225-guard",
+   "other_sources": [
+    "https://github.com/oliveiraD4vi/nbr-17225-guard/releases",
+    "https://guardiaonbr.com.br"
+   ],
+   "last_verified": "2026-12-09",
+   "audit_steps": [
+    "auto",
+    "man",
+    "rap"
+   ],
+   "analysis": "Open-source Chromium extension that turns the requirements and recommendations of the Brazilian standard NBR 17225:2025 into rules. It separates results into automatic, assisted and manual modes, and leaves the final decision to the auditor. Its scope is that of this Brazilian standard, independent of RGAA; the project is very recent and run by a single author.",
+   "pricing_model": "Free (open source)"
+  },
+  {
+   "id": "wick-ag-lens",
+   "name": "WICK-AG-Lens",
+   "category": "Emerging: IDE, MCP, AI and extensions",
+   "vendor": "sclavijosuero (GitHub repository)",
+   "type": "side-project",
+   "platforms": [
+    "Chrome DevTools extension",
+    "Node.js CLI (Playwright)",
+    "MCP server"
+   ],
+   "standards": [
+    "WCAG 2.0, 2.1 and 2.2 (levels A, AA and AAA)"
+   ],
+   "automation": "automatisé",
+   "pricing_detail": "MIT licence",
+   "version": "3.0.0",
+   "version_date": "2026-11-30",
+   "strengths_limits": "A single engine of 55 heuristic rules shared by a Chrome DevTools extension (visual overlays, focus order, impairment simulations, PDF analysis) and by a CLI / MCP server that runs Playwright in continuous integration or for AI agents. An article by the author dated 7 December 2026 presents this headless mode. The README details the tool's technical limits.",
+   "audience": "Developers, QA teams and AI coding agents",
+   "source_url": "https://github.com/sclavijosuero/wick-ag-lens",
+   "other_sources": [
+    "https://dev.to/sebastianclavijo/wick-ag-lens-goes-headless-real-time-a11y-via-cli-mcp-server-agent-skill-starring-25oj",
+    "https://chromewebstore.google.com/detail/wick-ag-lens-accessibilit/fjbgedagallcokpkfdlmpafcffblmlhd",
+    "https://www.npmjs.com/package/wick-ag-lens"
+   ],
+   "last_verified": "2026-12-09",
+   "audit_steps": [
+    "auto",
+    "man"
+   ],
+   "analysis": "Open-source suite combining a visual inspection extension in Chrome DevTools and a CLI / MCP server built on the same 55 heuristic rules, so that manual debugging and continuous-integration scans give the same result. The project is recent, carried by a single author, and its rules are heuristics; it does not replace a manual audit.",
+   "pricing_model": "Free (open source)"
+  },
+  {
+   "id": "wcagbrief-cli",
+   "name": "wcagbrief (CLI)",
+   "category": "Engines, checkers and automated platforms",
+   "vendor": "imsrvstv (GitHub repository)",
+   "type": "side-project",
+   "platforms": [
+    "Node.js CLI (Chrome or Edge required)"
+   ],
+   "standards": [
+    "WCAG 2.2 AA",
+    "EN 301 549 (EAA)",
+    "ADA"
+   ],
+   "automation": "automatisé",
+   "pricing_detail": "MIT licence",
+   "version": "0.1.1",
+   "version_date": "2026-12-05",
+   "strengths_limits": "Command-line scanner for continuous integration: runs the engine of the WCAGBrief extension (axe-core plus additional WCAG 2.2 checks) in a real browser, crawls up to 500 pages, outputs JSON, SARIF, Markdown, CSV or HTML, sets a failure threshold and can report only what is new compared with a baseline (README).",
+   "audience": "Developers and continuous-integration teams",
+   "source_url": "https://github.com/imsrvstv/wcagbrief-cli",
+   "other_sources": [
+    "https://www.npmjs.com/package/wcagbrief",
+    "https://wcagbrief.com/ci/"
+   ],
+   "last_verified": "2026-12-09",
+   "audit_steps": [
+    "auto",
+    "rap",
+    "suiv"
+   ],
+   "analysis": "Very recent command-line tool (first version published on 5 December 2026) that applies the engine of a Chrome extension to a whole site and exports results in formats usable by continuous integration. Like any automatic check, it covers only part of the WCAG criteria.",
+   "pricing_model": "Free (open source)"
+  },
+  {
+   "id": "a11y-advisor",
+   "name": "a11y-advisor",
+   "category": "Emerging: IDE, MCP, AI and extensions",
+   "vendor": "shaul1991 (GitHub repository)",
+   "type": "side-project",
+   "platforms": [
+    "Node.js CLI (npx)",
+    "Local MCP server (stdio)",
+    "Chrome extension (MV3, according to the repository)"
+   ],
+   "standards": [
+    "WCAG 2.2 AA",
+    "KWCAG 2.2 (Korea)",
+    "EAA / EN 301 549",
+    "ADA",
+    "JIS X 8341-3 (Japan)"
+   ],
+   "automation": "automatisé",
+   "pricing_detail": "MIT licence",
+   "version": "0.3.3",
+   "version_date": "2026-12-09",
+   "strengths_limits": "Audits a URL or an HTML file from the command line, through a local MCP server or a Chrome extension that measures computed contrast and target size (24 × 24 px); generates advisory prompts for AI agents, an offline HTML report and evidence items (VPAT, KWCAG report) for a reviewer to complete. The repository presents itself as a public beta and reminds that conformance is determined after manual tests (keyboard, screen reader).",
+   "audience": "Developers using AI coding agents",
+   "source_url": "https://github.com/shaul1991/a11y-advisor",
+   "other_sources": [
+    "https://github.com/shaul1991/a11y-advisor/releases",
+    "https://shaul1991.github.io/a11y-advisor/",
+    "https://www.npmjs.com/package/a11y-advisor"
+   ],
+   "last_verified": "2026-12-09",
+   "audit_steps": [
+    "auto",
+    "ctr",
+    "rap"
+   ],
+   "analysis": "Open-source tool created on 9 December 2026 that maps the findings of an automatic audit to five regulatory frameworks and prepares prompts for AI agents. The repository itself states that the score summarizes automatic checks and that a reviewer determines conformance after manual tests. Very early-stage project, worth following.",
+   "pricing_model": "Free (open source)"
   }
  ],
  "category_analysis": {
@@ -5954,7 +6132,7 @@
     "Fix tracking platforms (Aksé: tracking, tickets; ARC: monitoring and audits)."
    ],
    "limites": [
-    "The WCAG-EM Report Tool does not test pages and its repository is archived (last release in 2021).",
+    "The WCAG-EM Report Tool does not test pages; it is maintained by W3C (version 4.1.3 of 8 December 2026).",
     "Manual audit platforms (Aksé) run no automated tests, according to Includdy.",
     "Prices are often on quote or not published."
    ],
